@@ -1,0 +1,10 @@
+@"
+.env
+.env.*
+*.pyc
+__pycache__/
+venv/
+.venv/
+node_modules/
+*.log
+"@ | Out-File -FilePath .gitignore -Encoding utf8

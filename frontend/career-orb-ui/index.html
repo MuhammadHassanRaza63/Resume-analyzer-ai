@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Copilot - Premium Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Premium Ambient Background -->
+    <div class="ambient-bg">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+        <div class="ambient-orb orb-3"></div>
+    </div>
+    <div class="noise-overlay"></div>
+
+    <div class="app-wrapper">
+        <!-- Sleek SaaS Sidebar -->
+        <aside class="sidebar premium-glass">
+            <div class="brand">
+                <div class="brand-icon"><i class="fas fa-layer-group"></i></div>
+                <h1 class="logo-text">Career Copilot</h1>
+            </div>
+            
+            <div class="sidebar-scroll">
+                <!-- Group 1: Core Intelligence -->
+                <nav class="nav-menu">
+                    <p class="nav-label">Core Intelligence</p>
+                    <a href="#" class="nav-item active">
+                        <i class="fas fa-chart-pie"></i> Overview Dashboard
+                        <div class="active-indicator"></div>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-bullseye"></i> ATS Match Engine
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-exclamation-triangle"></i> Alerts & Red Flags
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-globe"></i> Market Intelligence
+                    </a>
+                </nav>
+
+                <!-- Group 2: Document Pipelines -->
+                <nav class="nav-menu mt-4">
+                    <p class="nav-label">Pipelines</p>
+                    <a href="#" class="nav-item" id="trigger-upload">
+                        <i class="fas fa-bolt"></i> Run ETL Simulator
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-history"></i> Document History
+                    </a>
+                </nav>
+
+                <!-- Group 3: AI & Automation -->
+                <nav class="nav-menu mt-4">
+                    <p class="nav-label">AI Assistants</p>
+                    <a href="#" class="nav-item" id="sidebarChatBtn">
+                        <i class="fas fa-robot text-purple"></i> RAG Copilot
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i class="fas fa-microphone-alt text-pink"></i> Voice Settings
+                    </a>
+                </nav>
+            </div>
+            
+            <div class="sidebar-bottom">
+                <button class="nav-item settings-btn"><i class="fas fa-cog"></i> Platform Settings</button>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="workspace">
+            <!-- Floating Top Header -->
+            <header class="top-header premium-glass">
+                <div class="breadcrumbs">
+                    <span class="text-muted">Core Intelligence</span> 
+                    <i class="fas fa-chevron-right divider"></i> 
+                    <span class="text-glow">Overview Dashboard</span>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="status-pill">
+                        <span class="pulse-dot"></span> System Online
+                    </div>
+                    <button class="action-btn export-btn"><i class="fas fa-download"></i> Export Data</button>
+                    <button class="icon-btn notification-btn">
+                        <i class="far fa-bell"></i><span class="badge-dot"></span>
+                    </button>
+                    <div class="user-profile">
+                        <div class="avatar-ring">
+                            <div class="avatar">HM</div>
+                        </div>
+                        <span class="user-name">Hamza Munir</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Bento Grid Dashboard -->
+            <div class="dashboard-content">
+                <header class="page-header">
+                    <h2>Intelligence Report</h2>
+                    <p>Real-time ATS parsing and data-driven career analytics.</p>
+                </header>
+
+                <div class="bento-grid">
+                    <!-- Main ATS Score (Large Bento Box) -->
+                    <div class="bento-box bento-large premium-glass flex-row">
+                        <div class="score-section">
+                            <h3 class="box-title">Overall ATS Match</h3>
+                            <div class="gauge-container">
+                                <svg class="gauge-svg" width="180" height="180">
+                                    <circle class="gauge-bg" cx="90" cy="90" r="80"></circle>
+                                    <circle class="gauge-progress" cx="90" cy="90" r="80"></circle>
+                                    <defs>
+                                        <linearGradient id="glowGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#3b82f6" />
+                                            <stop offset="50%" stop-color="#8b5cf6" />
+                                            <stop offset="100%" stop-color="#ec4899" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <div class="gauge-value"><span id="score-text">0</span><span class="percent">%</span></div>
+                            </div>
+                        </div>
+                        <div class="insight-section">
+                            <div class="insight-badge">Top 5% Candidate</div>
+                            <h2>High Potential Match</h2>
+                            <p>Your document structure aligns strongly with industry standard roles. Fixing the highlighted gaps will maximize recruiter visibility.</p>
+                            <button class="premium-btn primary-btn mt-4">Auto-Optimize Profile <i class="fas fa-magic"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Critical Alerts (Medium Bento Box) -->
+                    <div class="bento-box bento-medium premium-glass">
+                        <div class="box-header">
+                            <h3 class="box-title">Critical Alerts</h3>
+                            <span class="alert-count">2</span>
+                        </div>
+                        <div class="alerts-list">
+                            <div class="alert-item warning">
+                                <i class="fas fa-exclamation-triangle icon"></i>
+                                <span>Missing PostgreSQL details.</span>
+                            </div>
+                            <div class="alert-item error">
+                                <i class="fas fa-times-circle icon"></i>
+                                <span>Action verbs missing.</span>
+                            </div>
+                            <div class="alert-item success">
+                                <i class="fas fa-check-circle icon"></i>
+                                <span>Format consistency verified.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Market Skills (Wide Bento Box) -->
+                    <div class="bento-box bento-wide premium-glass">
+                        <h3 class="box-title">Skillset vs. Market Demand</h3>
+                        <div class="skills-matrix">
+                            <div class="skill-row">
+                                <div class="skill-info"><span>Python / Django API</span> <span class="skill-pct text-blue">95%</span></div>
+                                <div class="progress-track"><div class="progress-fill bg-blue" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span>GenAI & RAG Architecture</span> <span class="skill-pct text-purple">88%</span></div>
+                                <div class="progress-track"><div class="progress-fill bg-purple" style="width: 88%;"></div></div>
+                            </div>
+                            <div class="skill-row">
+                                <div class="skill-info"><span>Docker Containerization</span> <span class="skill-pct text-pink">45%</span></div>
+                                <div class="progress-track"><div class="progress-fill bg-pink" style="width: 45%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity Table -->
+                <div class="table-section premium-glass mt-6">
+                    <div class="box-header">
+                        <h3 class="box-title">Recent Document Pipelines</h3>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="premium-table">
+                            <thead>
+                                <tr>
+                                    <th>Document Architecture</th>
+                                    <th>Target Role</th>
+                                    <th>Analysis Score</th>
+                                    <th>Timestamp</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="doc-title">
+                                            <i class="fas fa-file-pdf text-pink"></i> 
+                                            <div>
+                                                <p>LegalMind_AI_Specs.pdf</p>
+                                                <span class="sub-text">2.4 MB • PDF</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>AI Systems Engineer</td>
+                                    <td><span class="status-badge optimal">85% Match</span></td>
+                                    <td class="sub-text">Just now</td>
+                                    <td><button class="ghost-btn">Review</button></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="doc-title">
+                                            <i class="fas fa-file-alt text-blue"></i> 
+                                            <div>
+                                                <p>Data_Pipeline_ETL_v2.docx</p>
+                                                <span class="sub-text">1.1 MB • DOCX</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Data Engineer</td>
+                                    <td><span class="status-badge decent">62% Match</span></td>
+                                    <td class="sub-text">Yesterday, 14:30</td>
+                                    <td><button class="ghost-btn">Review</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Live Pipeline Execution Loader -->
+    <div class="overlay-loader" id="pipelineLoader">
+        <div class="loader-card premium-glass">
+            <div class="loader-spinner"></div>
+            <h3>Executing Data Pipeline</h3>
+            <div class="loader-steps">
+                <div class="step active" id="step1"><i class="fas fa-sync-alt fa-spin"></i> Extracting Document Text</div>
+                <div class="step pending" id="step2"><i class="far fa-circle"></i> Parsing Structural Entities</div>
+                <div class="step pending" id="step3"><i class="far fa-circle"></i> Compiling Intelligence Report</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating AI Copilot Trigger -->
+    <button class="ai-trigger-btn" id="openChatBtn">
+        <i class="fas fa-sparkles"></i>
+    </button>
+
+    <!-- RAG AI Copilot Drawer -->
+    <div class="ai-drawer premium-glass" id="aiDrawer">
+        <div class="drawer-header">
+            <div>
+                <h3 class="drawer-title"><i class="fas fa-robot text-purple"></i> AI Career Copilot</h3>
+                <p class="drawer-sub">Context-aware mentoring assistant</p>
+            </div>
+            <button class="icon-btn" id="closeChatBtn"><i class="fas fa-times"></i></button>
+        </div>
+        
+        <div class="drawer-chat-area">
+            <div class="message system-msg">
+                <div class="msg-content">
+                    Data pipeline synchronized. I have analyzed your most recent documents. How can I optimize your career trajectory today?
+                </div>
+            </div>
+        </div>
+        
+        <div class="drawer-input-area">
+            <!-- Dedicated Standalone Language Selection (Strictly Separate) -->
+            <div class="language-selector">
+                <span class="lang-label">Voice Model:</span>
+                <label class="radio-label">
+                    <input type="radio" name="voiceLang" value="english" checked>
+                    <span class="radio-custom"></span> English
+                </label>
+                <label class="radio-label">
+                    <input type="radio" name="voiceLang" value="urdu">
+                    <span class="radio-custom"></span> Urdu
+                </label>
+            </div>
+            
+            <div class="input-group">
+                <button class="mic-btn"><i class="fas fa-microphone"></i></button>
+                <input type="text" class="chat-input" placeholder="Ask about your profile...">
+                <button class="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
